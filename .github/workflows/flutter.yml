@@ -1,0 +1,89 @@
+name: Flutter studio
+on:
+  workflow_dispatch:
+  push:
+    paths: ['flutter_app/**', 'flutter_backend/**', '.github/workflows/flutter.yml']
+  pull_request:
+    paths: ['flutter_app/**', 'flutter_backend/**', '.github/workflows/flutter.yml']
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.44.5'
+          cache: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m venv .venv
+      - run: .venv/bin/python -m pip install -r flutter_backend/requirements.txt
+      - run: .venv/bin/python -m unittest discover -s flutter_backend/tests -v
+      - run: flutter pub get
+        working-directory: flutter_app
+      - run: flutter analyze
+        working-directory: flutter_app
+      - run: flutter test
+        working-directory: flutter_app
+  native-creation:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.44.5'
+          cache: true
+      - run: flutter pub get
+        working-directory: flutter_app
+      - run: flutter test integration_test/local_creation_test.dart -d macos
+        working-directory: flutter_app
+      - run: flutter test integration_test/audio_cleaning_test.dart -d macos
+        working-directory: flutter_app
+      - run: flutter test integration_test/transitions_test.dart -d macos
+        working-directory: flutter_app
+      - run: flutter test integration_test/relook_test.dart -d macos
+        working-directory: flutter_app
+      - run: flutter test integration_test/variants_test.dart -d macos
+        working-directory: flutter_app
+  builds:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            command: flutter build apk --debug
+            artifact: flutter_app/build/app/outputs/flutter-apk/app-debug.apk
+            name: Android-APK
+          - os: windows-latest
+            command: flutter build windows --release
+            artifact: flutter_app/build/windows/x64/runner/Release/
+            name: Windows
+          - os: macos-latest
+            command: flutter build macos --release
+            artifact: flutter_app/build/macos/Build/Products/Release/
+            name: macOS
+          - os: macos-latest
+            command: flutter build ios --release --no-codesign
+            artifact: flutter_app/build/ios/iphoneos/
+            name: iOS-non-signe
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.44.5'
+          cache: true
+      - if: runner.os == 'Linux'
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - run: flutter pub get
+        working-directory: flutter_app
+      - run: ${{ matrix.command }}
+        working-directory: flutter_app
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.name }}
+          path: ${{ matrix.artifact }}

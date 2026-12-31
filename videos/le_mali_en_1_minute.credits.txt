@@ -1,0 +1,17 @@
+CRÉDITS DES ILLUSTRATIONS — LE MALI EN 1 MINUTE
+
+Vérifier les conditions de chaque licence avant toute republication.
+
+Scène 1 : File:The Blue Marble.jpg | Public domain | https://commons.wikimedia.org/wiki/File:The_Blue_Marble.jpg | Auteur : The photo was taken by the crew of Apollo 17 on their way to the Moon.  Antarctica, Africa, the Arabian Peninsula, Madagascar, and part of Asia are visible.Deglr6328's comments on modifying the image:
+
+I cropped the image and adjusted only the brightness/contrast and gamma in photoshop to, what appears to my eye, be a better color match to what might actually be seen from space than the color in Image:The Earth seen from Apollo 17.jpg, which I feel is too dark/red and just odd looking (like an old faded photo). I tried to match the color in the version I uploaded to other examples of this shot as provided by NASA on various pages of theirs.
+Scène 2 : File:Sadiola mining.jpg | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Sadiola_mining.jpg | Auteur : Iamgold
+Scène 3 : File:The Blue Marble.jpg | Public domain | https://commons.wikimedia.org/wiki/File:The_Blue_Marble.jpg | Auteur : The photo was taken by the crew of Apollo 17 on their way to the Moon.  Antarctica, Africa, the Arabian Peninsula, Madagascar, and part of Asia are visible.Deglr6328's comments on modifying the image:
+
+I cropped the image and adjusted only the brightness/contrast and gamma in photoshop to, what appears to my eye, be a better color match to what might actually be seen from space than the color in Image:The Earth seen from Apollo 17.jpg, which I feel is too dark/red and just odd looking (like an old faded photo). I tried to match the color in the version I uploaded to other examples of this shot as provided by NASA on various pages of theirs.
+Scène 4 : File:Sadiola mining.jpg | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Sadiola_mining.jpg | Auteur : Iamgold
+Scène 5 : File:Sadiola mining.jpg | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Sadiola_mining.jpg | Auteur : Iamgold
+Scène 6 : File:Sadiola mining.jpg | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Sadiola_mining.jpg | Auteur : Iamgold
+Scène 7 : Recherche impossible : HTTPError: 429 Client Error: Too many requests (76af2b0) for url: https://upload.wikimedia.org/wikipedia/commons/1/10/Sadiola_mining.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+Scène 8 : File:1794 Boulton and Anville Wall Map of Africa (most important 18th cntry map of Africa) - Geographicus - Africa2-boulton-1794.jpg | Public domain | https://commons.wikimedia.org/wiki/File:1794_Boulton_and_Anville_Wall_Map_of_Africa_(most_important_18th_cntry_map_of_Africa)_-_Geographicus_-_Africa2-boulton-1794.jpg | Auteur : Solomon Boulton / Jean Baptiste Bourguignon d'Anville
+Scène 9 : File:Bamako Boulangerie.jpg | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Bamako_Boulangerie.jpg | Auteur : Jelle Jansen

@@ -1,0 +1,5 @@
+Tool: built-in image_gen.imagegen
+Reference: logo_explorons_mali.png
+Output: assets/logo_video.png (RGBA, transparent background)
+
+Use case: background-extraction. Edit target: the supplied original Explorons le Mali logo. Remove ONLY the exterior white backdrop and the exterior gray cast shadow. Deliver a clean PNG cutout with a genuine transparent alpha background. This is NOT a redesign: keep the existing Mali flag/map, mosque, baobab, boat, film strip, badge, all colors, shapes, fine details and all original lettering exactly as supplied. Do not redraw, simplify, restyle, rearrange, change spelling or add anything. Preserve the white lettering inside the green badge, the white outline around the map, bright sky and all interior whites: those are part of the logo. Only pixels outside the connected outer silhouette become transparent. Maintain the original portrait proportions and the original placement of every element. No white rectangle, no white rounded card, no checkerboard painted into the pixels, no backdrop, no new shadow. Output only the faithful original logo isolated on transparency, suitable to overlay directly on a video.
